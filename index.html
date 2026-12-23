@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050507" />
+  <meta name="description" content="M Haseeb — Shopify Developer & E-commerce Specialist. Building modern, responsive and visually engaging Shopify experiences." />
+  <meta property="og:title" content="M Haseeb — Shopify Developer" />
+  <meta property="og:description" content="Crafting digital experiences that sell." />
+  <title>M Haseeb — Shopify Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-label="Loading portfolio">
+    <div class="loader-mark">MH<span>.</span></div>
+    <div class="loader-bottom"><span>PREPARING EXPERIENCE</span><strong id="loadPercent">00%</strong></div>
+    <div class="loader-track"><i id="loadBar"></i></div>
+  </div>
+
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="M Haseeb home"><span class="brand-mark">MH</span><span class="brand-name">M HASEEB<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS</div>
+        <p class="hero-intro reveal">HELLO, I'M <span>M HASEEB</span></p>
+        <h1 class="hero-title reveal">CRAFTING<br> DIGITAL<br><em>EXPERIENCES</em><br> THAT SELL<span class="purple-period">.</span></h1>
+        <p class="hero-role reveal">Shopify Developer <b>·</b> E-commerce Specialist</p>
+        <p class="hero-description reveal">I build modern, high-performing and visually engaging Shopify stores that turn ideas into memorable shopping experiences.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary magnetic" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-ghost magnetic" href="#contact">Let's work together <span>↗</span></a>
+        </div>
+        <div class="hero-meta reveal"><span>BASED IN PAKISTAN</span><span class="meta-line"></span><span>1+ YEAR EXPERIENCE</span></div>
+      </div>
+      <div class="hero-art" aria-label="Portrait of M Haseeb">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-sphere" id="heroSphere"><canvas id="orbCanvas"></canvas></div>
+        <div class="portrait-frame">
+          <!-- Add your real portrait at images/haseeb.jpg. Keep your original face unchanged. -->
+          <img src="images/haseeb.jpg" alt="M Haseeb, Shopify Developer" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+          <div class="portrait-fallback"><span>MH</span><small>ADD YOUR PHOTO<br>images/haseeb.jpg</small></div>
+        </div>
+        <div class="floating-tag tag-top"><span class="tag-icon">✳</span> DIGITAL CRAFT</div>
+        <div class="floating-tag tag-bottom"><span class="tag-pulse"></span> SHOPIFY DEVELOPER</div>
+        <div class="art-index">01 <span>/</span> 04</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-wheel"></span> SCROLL TO EXPLORE</a>
+      <div class="hero-side-note">DESIGN · DEVELOP · DELIVER</div>
+    </section>
+
+    <section class="about section-shell section-pad" id="about">
+      <div class="section-kicker reveal"><span>01 / ABOUT</span><i></i><span>THE PERSON BEHIND THE PIXELS</span></div>
+      <div class="about-layout">
+        <div class="about-visual reveal">
+          <div class="about-photo-wrap">
+            <img src="images/haseeb.jpg" alt="M Haseeb portrait" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+            <div class="about-photo-fallback"><span>MH</span><small>YOUR PHOTO</small></div>
+            <span class="photo-corner corner-tl"></span><span class="photo-corner corner-br"></span>
+          </div>
+          <div class="photo-caption"><span>CREATIVE MIND</span><span>● 01.0</span></div>
+        </div>
+        <div class="about-copy">
+          <p class="micro-label reveal">A LITTLE INTRODUCTION</p>
+          <h2 class="section-heading reveal">BEHIND THE CODE,<br>THERE'S <em>CREATIVITY.</em></h2>
+          <p class="body-copy reveal">I'm M Haseeb, a Shopify Developer focused on building beautiful and functional e-commerce experiences. With over one year of practical experience, I've worked on multiple Shopify stores, handling development, theme customization and responsive design.</p>
+          <p class="body-copy muted reveal">I believe a great online store should not only look beautiful but also provide a seamless shopping experience.</p>
+          <a class="text-link reveal" href="#contact">LET'S CREATE SOMETHING <span>↗</span></a>
+          <div class="stats-grid reveal">
+            <div class="stat"><strong>01<span>+</span></strong><small>YEAR EXPERIENCE</small></div>
+            <div class="stat"><strong>07</strong><small>STORE PROJECTS</small></div>
+            <div class="stat"><strong>05</strong><small>CORE SKILLS</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-shell section-pad" id="skills">
+      <div class="section-kicker reveal"><span>02 / TOOLKIT</span><i></i><span>BUILT WITH INTENTION</span></div>
+      <div class="skills-head"><h2 class="section-heading reveal">MY TECHNICAL<br><em>TOOLKIT.</em></h2><p class="body-copy reveal">The tools I use to bring thoughtful, functional and polished e-commerce experiences to life.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><span class="skill-number">01</span><div class="skill-symbol shopify-symbol">S</div><h3>Shopify</h3><p>Store development & customization</p><span class="skill-arrow">↗</span></article>
+        <article class="skill-card reveal"><span class="skill-number">02</span><div class="skill-symbol liquid-symbol">{ }</div><h3>Liquid</h3><p>Shopify theme templating</p><span class="skill-arrow">↗</span></article>
+        <article class="skill-card reveal"><span class="skill-number">03</span><div class="skill-symbol html-symbol">&lt;/&gt;</div><h3>HTML5</h3><p>Semantic web structure</p><span class="skill-arrow">↗</span></article>
+        <article class="skill-card reveal"><span class="skill-number">04</span><div class="skill-symbol css-symbol">#</div><h3>CSS3</h3><p>Responsive visual styling</p><span class="skill-arrow">↗</span></article>
+        <article class="skill-card reveal"><span class="skill-number">05</span><div class="skill-symbol js-symbol">JS</div><h3>JavaScript</h3><p>Interactive web experiences</p><span class="skill-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="projects section-shell section-pad" id="projects">
+      <div class="section-kicker reveal"><span>03 / SELECTED WORK</span><i></i><span>STORES I'VE WORKED ON</span></div>
+      <div class="projects-heading"><div><h2 class="section-heading reveal">DIGITAL STORES.<br><em>REAL EXPERIENCES.</em></h2><p class="body-copy reveal">A selection of e-commerce stores I've had the opportunity to work on.</p></div><span class="project-count reveal">07 <small>PROJECTS</small></span></div>
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card project-featured reveal">
+          <a class="project-visual project-poly" href="https://polycspcos.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Poly C's website"><div class="browser-bar"><i></i><i></i><i></i><span>polycspcos.com</span></div><div class="mock-brand">POLY C'S</div><div class="mock-copy">BEAUTY<br>IN EVERY<br><em>DETAIL.</em></div><div class="mock-product-shape"></div><span class="mock-visit">VIEW STORE ↗</span></a>
+          <div class="project-info"><div><span class="project-id">01 / BEAUTY & COSMETICS</span><h3>Poly C's</h3></div><a class="round-link" href="https://polycspcos.com/" target="_blank" rel="noopener noreferrer">↗</a></div>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-visual project-mermade" href="https://mermadehair.com" target="_blank" rel="noopener noreferrer" aria-label="Visit MerMade Hair website"><div class="browser-bar"><i></i><i></i><i></i><span>mermadehair.com</span></div><div class="mock-brand">mermade hair</div><div class="mock-copy">GOOD HAIR<br>HAPPENS<br><em>HERE.</em></div><div class="mock-product-shape"></div><span class="mock-visit">VIEW STORE ↗</span></a>
+          <div class="project-info"><div><span class="project-id">02 / HAIR & BEAUTY</span><h3>MerMade Hair</h3></div><a class="round-link" href="https://mermadehair.com" target="_blank" rel="noopener noreferrer">↗</a></div>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-visual project-vuori" href="https://vuoriclothing.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Vuori website"><div class="browser-bar"><i></i><i></i><i></i><span>vuoriclothing.com</span></div><div class="mock-brand">VUORI</div><div class="mock-copy">MOVE<br>IN YOUR<br><em>ELEMENT.</em></div><div class="mock-product-shape"></div><span class="mock-visit">VIEW STORE ↗</span></a>
+          <div class="project-info"><div><span class="project-id">03 / APPAREL & LIFESTYLE</span><h3>Vuori</h3></div><a class="round-link" href="https://vuoriclothing.com" target="_blank" rel="noopener noreferrer">↗</a></div>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-visual project-rhone" href="https://www.rhone.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Rhone website"><div class="browser-bar"><i></i><i></i><i></i><span>rhone.com</span></div><div class="mock-brand">RHONE</div><div class="mock-copy">PURPOSE<br>IN EVERY<br><em>MOTION.</em></div><div class="mock-product-shape"></div><span class="mock-visit">VIEW STORE ↗</span></a>
+          <div class="project-info"><div><span class="project-id">04 / PERFORMANCE APPAREL</span><h3>Rhone</h3></div><a class="round-link" href="https://www.rhone.com" target="_blank" rel="noopener noreferrer">↗</a></div>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-visual project-spydr" href="https://spydrguard.com" target="_blank" rel="noopener noreferrer" aria-label="Visit SpydrGuard website"><div class="browser-bar"><i></i><i></i><i></i><span>spydrguard.com</span></div><div class="mock-brand">SPYDRGUARD</div><div class="mock-copy">PROTECTION<br>MEETS<br><em>PRECISION.</em></div><div class="mock-product-shape"></div><span class="mock-visit">VIEW STORE ↗</span></a>
+          <div class="project-info"><div><span class="project-id">05 / E-COMMERCE</span><h3>SpydrGuard</h3></div><a class="round-link" href="https://spydrguard.com" target="_blank" rel="noopener noreferrer">↗</a></div>
+        </article>
+        <article class="project-card reveal">
+          <a class="project-visual project-betsu" href="https://betsustudio.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Betsu Studio website"><div class="browser-bar"><i></i><i></i><i></i><span>betsustudio.com</span></div><div class="mock-brand">BETSU STUDIO</div><div class="mock-copy">FORM<br>FOLLOWS<br><em>FEELING.</em></div><div class="mock-product-shape"></div><span class="mock-visit">VIEW STORE ↗</span></a>
+          <div class="project-info"><div><span class="project-id">06 / STUDIO & DESIGN</span><h3>Betsu Studio</h3></div><a class="round-link" href="https://betsustudio.com" target="_blank" rel="noopener noreferrer">↗</a></div>
+        </article>
+        <article class="project-card project-last reveal">
+          <a class="project-visual project-achare" href="https://achare.co.uk" target="_blank" rel="noopener noreferrer" aria-label="Visit Achare website"><div class="browser-bar"><i></i><i></i><i></i><span>achare.co.uk</span></div><div class="mock-brand">ACHARE</div><div class="mock-copy">A MORE<br>THOUGHTFUL<br><em>EVERYDAY.</em></div><div class="mock-product-shape"></div><span class="mock-visit">VIEW STORE ↗</span></a>
+          <div class="project-info"><div><span class="project-id">07 / E-COMMERCE</span><h3>Achare</h3></div><a class="round-link" href="https://achare.co.uk" target="_blank" rel="noopener noreferrer">↗</a></div>
+        </article>
+      </div>
+      <p class="projects-note">Project previews are stylized placeholders. Replace them with screenshots of the actual stores before publishing.</p>
+    </section>
+
+    <section class="services section-shell section-pad" id="services">
+      <div class="section-kicker reveal"><span>04 / WHAT I DO</span><i></i><span>FROM IDEA TO EXECUTION</span></div>
+      <h2 class="section-heading reveal">WHAT I BRING<br>TO <em>YOUR BUSINESS.</em></h2>
+      <div class="services-grid">
+        <article class="service-card reveal"><span>01</span><div class="service-icon">◈</div><h3>Shopify Store Development</h3><p>Building polished Shopify storefronts tailored to your brand and business needs.</p><b>↗</b></article>
+        <article class="service-card reveal"><span>02</span><div class="service-icon">⌘</div><h3>Theme Customization</h3><p>Customizing Shopify themes to create a distinctive and consistent store experience.</p><b>↗</b></article>
+        <article class="service-card reveal"><span>03</span><div class="service-icon">{ }</div><h3>Liquid Development</h3><p>Working with Shopify Liquid to customize storefront sections and theme functionality.</p><b>↗</b></article>
+        <article class="service-card reveal"><span>04</span><div class="service-icon">▣</div><h3>Responsive Design</h3><p>Creating layouts that feel clear, intuitive and consistent across screen sizes.</p><b>↗</b></article>
+        <article class="service-card reveal"><span>05</span><div class="service-icon">⌁</div><h3>Shopify Bug Fixing</h3><p>Investigating storefront issues and implementing thoughtful fixes.</p><b>↗</b></article>
+        <article class="service-card reveal"><span>06</span><div class="service-icon">✳</div><h3>UI/UX Improvements</h3><p>Refining visual hierarchy and shopping flows for a smoother customer experience.</p><b>↗</b></article>
+      </div>
+    </section>
+
+    <section class="process section-shell section-pad">
+      <div class="section-kicker reveal"><span>05 / PROCESS</span><i></i><span>GOOD WORK, BUILT WITH CARE</span></div>
+      <h2 class="section-heading reveal">FROM FIRST THOUGHT<br>TO <em>FINAL LAUNCH.</em></h2>
+      <div class="process-line"></div>
+      <div class="process-grid">
+        <article class="process-step reveal"><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Discover</h3><p>Understand the business, brand and project requirements.</p></article>
+        <article class="process-step reveal"><span class="step-no">02</span><div class="step-icon">✳</div><h3>Design</h3><p>Plan the visual direction and user experience.</p></article>
+        <article class="process-step reveal"><span class="step-no">03</span><div class="step-icon">⌘</div><h3>Develop</h3><p>Build and customize the Shopify store.</p></article>
+        <article class="process-step reveal"><span class="step-no">04</span><div class="step-icon">↗</div><h3>Deliver</h3><p>Test, refine and deliver the finished experience.</p></article>
+      </div>
+    </section>
+
+    <section class="statement section-shell">
+      <div class="statement-orb"></div>
+      <p class="micro-label reveal">A SIMPLE WAY TO LOOK AT IT</p>
+      <h2 class="statement-text reveal">DESIGN WITH PURPOSE.<br><em>DEVELOP WITH PASSION.</em><br>BUILD FOR IMPACT<span>.</span></h2>
+      <div class="statement-bottom"><span>THOUGHTFUL DESIGN</span><span>×</span><span>QUALITY DEVELOPMENT</span><span>×</span><span>BETTER EXPERIENCES</span></div>
+    </section>
+
+    <section class="contact section-shell section-pad" id="contact">
+      <div class="section-kicker reveal"><span>06 / CONTACT</span><i></i><span>YOUR NEXT PROJECT STARTS HERE</span></div>
+      <div class="contact-layout">
+        <div class="contact-copy"><p class="micro-label reveal">HAVE SOMETHING IN MIND?</p><h2 class="contact-heading reveal">LET'S BUILD<br><em>SOMETHING</em><br>AMAZING<span>.</span></h2><p class="body-copy reveal">Looking for a Shopify Developer to bring your e-commerce vision to life? Let's connect and create something extraordinary.</p>
+          <div class="contact-actions reveal"><a class="button button-primary magnetic" href="https://wa.me/923046465430" target="_blank" rel="noopener noreferrer">Chat on WhatsApp <span>↗</span></a><a class="button button-ghost magnetic" href="mailto:haseeb6465430@gmail.com">Send an email <span>↗</span></a></div>
+        </div>
+        <div class="contact-card reveal"><span class="contact-card-label">DIRECT CONTACT</span><a href="mailto:haseeb6465430@gmail.com"><small>EMAIL</small><strong>haseeb6465430@gmail.com</strong><span>↗</span></a><a href="https://wa.me/923046465430" target="_blank" rel="noopener noreferrer"><small>WHATSAPP</small><strong>+92 304 6465430</strong><span>↗</span></a><div class="contact-availability"><i></i> OPEN TO DISCUSSING PROJECTS</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="footer-brand" href="#home">MH<span>.</span></a>
+    <p>Building modern digital experiences with Shopify.</p>
+    <div class="footer-links"><a href="#home">HOME</a><a href="#projects">WORK</a><a href="#contact">CONTACT</a></div>
+    <span class="copyright">© <span id="year"></span> M HASEEB. ALL RIGHTS RESERVED.</span>
+  </footer>
+  <a class="back-top" href="#top" aria-label="Back to top">↑</a>
+</body>
+</html>
